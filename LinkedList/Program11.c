@@ -10,6 +10,8 @@ typedef struct node
 void  InsertFirst( PPNODE first , int iNo)
 {
     PNODE newn = NULL;
+    newn = (PNODE) malloc (sizeof(NODE));
+    
     newn->data = iNo;
     newn->next = NULL;
 
