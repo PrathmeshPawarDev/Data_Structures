@@ -18,5 +18,7 @@ int main()
 
     printf("%d\n",ptr->data);
 
+    free(ptr);
+
     return EXIT_SUCCESS;
 }
