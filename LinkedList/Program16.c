@@ -101,7 +101,6 @@ int main()
         
     iRet = Count(head);
     printf("No. of nodes are :%d\n",iRet);
-
     
     return EXIT_SUCCESS;
 }
