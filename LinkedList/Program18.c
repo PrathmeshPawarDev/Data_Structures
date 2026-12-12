@@ -47,7 +47,28 @@ void DeleteFirst(PPNODE first)
 }
 void DeleteLast(PPNODE first)
 {
-    //logic
+     if(*first == NULL)
+    {
+        return;
+    }
+    else if( (*first) ->next == NULL)
+    {
+        free(*first);
+        *first = NULL;
+    }
+    else
+    {
+        PNODE temp = NULL;
+        temp = *first;
+        
+        while (temp->next->next != NULL)
+        {
+            temp = temp->next;
+        }
+        free(temp->next);
+        temp->next = NULL;
+        
+    }
 }
 
 void InsertLast(PPNODE first ,int iNo)
@@ -121,6 +142,12 @@ int main()
     printf("number of nodes are :%d\n",iRet);
 
     DeleteFirst(&head);
+    Display(head);
+    
+    iRet = Count(head);
+    printf("number of nodes are :%d\n",iRet);
+
+    DeleteLast(&head);
     Display(head);
     
     iRet = Count(head);
