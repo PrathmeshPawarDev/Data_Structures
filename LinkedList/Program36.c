@@ -94,6 +94,10 @@ void DeleteLast(PPNODE first, PPNODE last)
 }
 void Display(PNODE first, PNODE last)
 {
+    if(first == NULL && last == NULL)
+    {
+        return;
+    }
     do
     {
         printf("|%d|->", first->data);
@@ -104,6 +108,10 @@ void Display(PNODE first, PNODE last)
 int Count(PNODE first, PNODE last)
 {
     int iCount = 0;
+    if(first == NULL && last == NULL)
+    {
+        return 0;
+    }
     do
     {
         iCount++;
